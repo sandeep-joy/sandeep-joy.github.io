@@ -51,7 +51,8 @@ For a complete and most up to date list, see [Google Scholar](https://scholar.go
 Contact
 ======
 
-* *Email*: sjoy AT physics DOT ucla DOT edu
+* *Email*: sjoy AT physics DOT ucla DOT edu (Please note that any emails sent to sj24u@fsu.edu or sjoy@magnet.fsu.edu  will NOT get a response. I am not ignoring them; I simply do not receive them because that email account is closed.)
+
 
 * *Address*: 475 Portola Plaza, Los Angeles CA 90095
 
