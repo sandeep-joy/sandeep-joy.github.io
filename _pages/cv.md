@@ -34,7 +34,7 @@ Education
   * August 2014 - May 2019
 
 
-Publications since 2026
+<!--Publications since 2026-->
 ======
 
  <!--Showing publications since 2023.-->
@@ -43,8 +43,8 @@ For a complete and most up to date list, see [Google Scholar](https://scholar.go
 
 
 
-1. Zekang Zhou, Kilian Krotzsch, Raphael Ayache, Yonggen Li, **Sandeep Joy**, Kenji Watanabe, Takashi Taniguchi, Moty Heiblum, Preden Roulleau, and Mitali Banerjee, *[Competing Orders Driven by Wigner Crystal Phase in Rhombohedral Graphene](https://arxiv.org/abs/2607.15014)*, 	arXiv:2607.15014  (2026).
-2.  **Sandeep Joy**, Brian Skinner, *[Disorder-induced liquid-solid phase coexistence in 2D electron systems](https://link.aps.org/doi/10.1103/71l6-w8hl)*, Phys. Rev. B 113, L201117 (2026), *Editors' Suggestion*.
+<!--1. Zekang Zhou, Kilian Krotzsch, Raphael Ayache, Yonggen Li, **Sandeep Joy**, Kenji Watanabe, Takashi Taniguchi, Moty Heiblum, Preden Roulleau, and Mitali Banerjee, *[Competing Orders Driven by Wigner Crystal Phase in Rhombohedral Graphene](https://arxiv.org/abs/2607.15014)*, 	arXiv:2607.15014  (2026).
+2.  **Sandeep Joy**, Brian Skinner, *[Disorder-induced liquid-solid phase coexistence in 2D electron systems](https://link.aps.org/doi/10.1103/71l6-w8hl)*, Phys. Rev. B 113, L201117 (2026), *Editors' Suggestion*.-->
 
 
 
