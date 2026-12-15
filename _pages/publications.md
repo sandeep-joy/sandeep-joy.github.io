@@ -9,7 +9,7 @@ author_profile: true
 Publications since 2026
 ======
 
-For a complete and most up to date list, see [Google Scholar](https://scholar.google.ca/citations?user=3eANUVAAAAAJ&hl=en&oi=ao) or the [arXiv](https://arxiv.org/search/?query=Joy%2C+Sandeep&searchtype=all&source=header).-->
+For a complete and most up to date list, see [Google Scholar](https://scholar.google.ca/citations?user=3eANUVAAAAAJ&hl=en&oi=ao) or the [arXiv](https://arxiv.org/search/?query=Joy%2C+Sandeep&searchtype=all&source=header).
 
 
 **2026**
