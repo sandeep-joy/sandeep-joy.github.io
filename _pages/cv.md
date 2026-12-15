@@ -12,12 +12,12 @@ redirect_from:
 Employment
 ======
 
-* *[Inaugural Bhaumik Prize](https://www.chemistry.ucla.edu/bhaumik-prize-postdoctoral-fellows-program/)* Postdoctoral Fellow
+* *[Inaugural Bhaumik Prize Postdoctoral Fellow](https://www.chemistry.ucla.edu/bhaumik-prize-postdoctoral-fellows-program/)* 
   * [University of California Los Angeles](https://www.pa.ucla.edu), Los Angeles, CA, USA
   * Supervisor: Prof. [Anshul Kogar](https://kogargroup.physics.ucla.edu)
   * September 2026 - present
 
-* *[Quantum Initiative](https://quantum.fsu.edu)* Postdoctoral Fellow
+* *[Quantum Initiative Postdoctoral Fellow](https://quantum.fsu.edu)* 
   * [National High Magnetic Field Laboratory](https://nationalmaglab.org) & [Florida State University](https://physics.fsu.edu), Tallahassee, FL, USA
   * Supervisor: Prof. [Cyprian Lewandowski](https://physics.fsu.edu/person/cyprian-lewandowski)
   * September 2024 - August 2026
