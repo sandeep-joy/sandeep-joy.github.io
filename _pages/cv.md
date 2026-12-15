@@ -34,8 +34,8 @@ Education
   * August 2014 - May 2019
 
 
-Publications since 2026
-======
+<!--Publications since 2026
+======--!>
 
  <!--Showing publications since 2023.-->
 
