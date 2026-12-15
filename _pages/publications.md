@@ -9,6 +9,9 @@ author_profile: true
 Publications since 2026
 ======
 
+For a complete and most up to date list, see [Google Scholar](https://scholar.google.ca/citations?user=3eANUVAAAAAJ&hl=en&oi=ao) or the [arXiv](https://arxiv.org/search/?query=Joy%2C+Sandeep&searchtype=all&source=header).-->
+
+
 **2026**
 
 1.  **Sandeep Joy**, Brian Skinner, *[Wigner crystallization in Bernal bilayer graphene](https://journals.aps.org/prb/abstract/10.1103/g5rw-3b5x)*, Phys. Rev. B 114, 345117 (2026), complementary to our recent work *[Phys. Rev. Lett. 135, 256502 (2025)](https://journals.aps.org/prl/abstract/10.1103/h5hy-jh6m)*.
